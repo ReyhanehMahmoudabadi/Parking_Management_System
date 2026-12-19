@@ -1,4 +1,4 @@
-# 🚗 Parking Management System
+# 🚗Parking Management System
 
 A Python-based parking management application for registering, displaying, and searching vehicle records.
 
